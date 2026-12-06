@@ -1,0 +1,16 @@
+{
+  "name": "روان‌یار — همراه سلامت روان",
+  "short_name": "روان‌یار",
+  "description": "آزمون‌های غربالگری، دفترچه خاطرات CBT و تمرین‌های آرام‌سازی؛ همه داده‌ها فقط روی دستگاه شما.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f7f5",
+  "theme_color": "#2a9d8f",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
